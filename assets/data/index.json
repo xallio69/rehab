@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "addiction_types": [
+    "alcohol",
+    "drugs",
+    "porn",
+    "gaming",
+    "gambling",
+    "food",
+    "nicotine",
+    "mental_health",
+    "general"
+  ],
+  "story_counts": {
+    "general": 2973,
+    "alcohol": 1877,
+    "drugs": 4630,
+    "nicotine": 738,
+    "porn": 1137,
+    "gambling": 508,
+    "gaming": 402,
+    "mental_health": 2770,
+    "food": 1339
+  },
+  "quote_count": 894
+}
